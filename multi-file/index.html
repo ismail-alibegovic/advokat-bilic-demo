@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advokatska Kancelarija Bilić - Advokat Sarajevo | Demo</title>
+  <meta name="description" content="Advokat Sarajevo - Advokatska kancelarija Bilić | Krivično pravo | Ustavno i konvencijsko pravo | Građansko pravo | Privredno pravo. Advokat Senad Bilić i saradnici.">
+  <meta name="keywords" content="advokat Sarajevo, advokatska kancelarija Bilić, krivično pravo, građansko pravo, privredno pravo, ustavno pravo">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== Scroll progress bar ===== -->
+  <div class="scroll-progress" id="scrollProgress"><span></span></div>
+
+  <!-- ===== Top bar ===== -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <a href="https://maps.google.com/?q=Kemal+Begova+4+Sarajevo" target="_blank" rel="noopener">
+          <i class="fas fa-map-marker-alt"></i> Kemal Begova br. 4, 71000 Sarajevo
+        </a>
+        <a href="mailto:senad@advokatbilic.ba"><i class="fas fa-envelope"></i> senad@advokatbilic.ba</a>
+      </div>
+      <div class="topbar__right">
+        <span><i class="far fa-clock"></i> Pon – Pet: 08:00 – 16:00</span>
+        <a href="tel:+38733556790"><i class="fas fa-phone"></i> +387 33 556 790</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="brand">
+        <span class="brand__logo"><img src="assets/img/logo.png" alt="Bilić Law Logo"></span>
+        <span class="brand__text">
+          <span class="brand__name">Bilić</span>
+          <span class="brand__sub">Advokat Sarajevo</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link is-active">Početna</a>
+        <a href="#about" class="nav__link">O nama</a>
+        <a href="#services" class="nav__link">Usluge</a>
+        <a href="#team" class="nav__link">Advokati</a>
+        <a href="#faq" class="nav__link">Pitanja</a>
+        <a href="#ethics" class="nav__link">Etika</a>
+        <a href="#contact" class="nav__link">Kontakt</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--navy header__cta">Zatraži savjet <i class="fas fa-arrow-right"></i></a>
+      <button class="menu-toggle" aria-label="Otvori meni" id="menuToggle"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+  <div class="nav-overlay"></div>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__eyebrow">Advokatska Kancelarija Bilić</div>
+      <h1 class="hero__title">Advokat Sarajevo<br><em>Senad Bilić i saradnici</em></h1>
+      <p class="hero__sub">
+        Više od dvije decenije iskustva u krivičnom, građanskom, privrednom
+        i ustavno-konvencijskom pravu. Pružamo profesionalnu pravnu zaštitu
+        pred svim domaćim sudovima, Ustavnim sudom BiH i Europskim sudom
+        za ljudska prava.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--gold">Besplatna konsultacija <i class="fas fa-arrow-right"></i></a>
+        <a href="#services" class="btn btn--outline">Naše usluge <i class="fas fa-gavel"></i></a>
+      </div>
+      <div class="hero__meta">
+        <div class="hero__meta-item">
+          <h4>25+</h4>
+          <span>Godina iskustva</span>
+        </div>
+        <div class="hero__meta-item">
+          <h4>4</h4>
+          <span>Oblasti prava</span>
+        </div>
+        <div class="hero__meta-item">
+          <h4>500+</h4>
+          <span>Zastupanih predmeta</span>
+        </div>
+        <div class="hero__meta-item">
+          <h4>3</h4>
+          <span>Advokata u timu</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll-down indicator -->
+    <a href="#about" class="hero__scroll-down" aria-label="Skroluj dolje">
+      <span class="hero__scroll-text">Saznaj više</span>
+      <span class="hero__scroll-mouse">
+        <span class="hero__scroll-wheel"></span>
+      </span>
+    </a>
+  </section>
+
+  <!-- ===== Sliding text marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Krivično pravo <i class="fas fa-gavel"></i></span>
+      <span class="marquee__item">Građansko pravo <i class="fas fa-balance-scale"></i></span>
+      <span class="marquee__item">Privredno pravo <i class="fas fa-briefcase"></i></span>
+      <span class="marquee__item">Ustavno pravo <i class="fas fa-landmark"></i></span>
+      <span class="marquee__item">Naknada štete <i class="fas fa-hand-holding-medical"></i></span>
+      <span class="marquee__item">Parnični postupci <i class="fas fa-file-contract"></i></span>
+      <span class="marquee__item">Radni sporovi <i class="fas fa-users"></i></span>
+      <span class="marquee__item">Stečaj &amp; likvidacija <i class="fas fa-building"></i></span>
+      <!-- Duplicate for seamless loop -->
+      <span class="marquee__item">Krivično pravo <i class="fas fa-gavel"></i></span>
+      <span class="marquee__item">Građansko pravo <i class="fas fa-balance-scale"></i></span>
+      <span class="marquee__item">Privredno pravo <i class="fas fa-briefcase"></i></span>
+      <span class="marquee__item">Ustavno pravo <i class="fas fa-landmark"></i></span>
+      <span class="marquee__item">Naknada štete <i class="fas fa-hand-holding-medical"></i></span>
+      <span class="marquee__item">Parnični postupci <i class="fas fa-file-contract"></i></span>
+      <span class="marquee__item">Radni sporovi <i class="fas fa-users"></i></span>
+      <span class="marquee__item">Stečaj &amp; likvidacija <i class="fas fa-building"></i></span>
+    </div>
+  </div>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container about__grid">
+      <div class="about__media reveal">
+        <div class="about__media-img">
+          <img src="assets/img/kancelarija.jpg" alt="Advokatska Kancelarija Bilić Sarajevo">
+        </div>
+        <div class="about__media-tag">
+          <h3>1999</h3>
+          <p>Godina osnivanja advokatske kancelarije</p>
+        </div>
+      </div>
+
+      <div class="about__content reveal reveal--delay-1">
+        <div class="sec-head" style="text-align:left;">
+          <span class="sec-head__eyebrow">O Kancelariji</span>
+          <h2 class="sec-head__title">Pravna zaštita zasnovana na <em>iskustvu i povjerenju</em></h2>
+        </div>
+        <p class="about__lead">
+          Advokatska kancelarija Bilić iz Sarajeva okuplja tim iskusnih advokata
+          koji klijentima pružaju kompleksnu pravnu pomoć u svim oblastima prava.
+          Osnivač kancelarije, advokat <strong>Senad Bilić</strong>, bivši sudac
+          Općinskog suda u Sarajevu, od 1999. godine se posvetio advokaturi,
+          donoseći bogato sudsko iskustvo u zastupanje stranaka.
+        </p>
+        <p class="about__lead">
+          Naš tim kombinuje duboko pravno znanje, analitički pristup i
+          posvećenost svakom pojedinom predmetu. Zastupamo klijente pred
+          svim instancama sudova u Bosni i Hercegovini, kao i pred
+          Ustavnim sudom BiH i Europskim sudom za ljudska prava u Strazburzu.
+        </p>
+
+        <ul class="about__list">
+          <li>Bivši sudac u kaznenim predmetima</li>
+          <li>Magistri prava i pravosudni ispiti</li>
+          <li>Predstavke pred ESLJP Strazburz</li>
+          <li>Apelacije pred Ustavnim sudom BiH</li>
+          <li>Višejezična komunikacija (EN / DE)</li>
+          <li>Stroga advokatska tajna</li>
+        </ul>
+
+        <div class="about__signature">
+          <div>
+            <div class="about__signature-name">Senad Bilić</div>
+            <div class="about__signature-role">Osnivač &amp; Advokat</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Practice areas ===== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Oblasti Prava</span>
+        <h2 class="sec-head__title">Naše područje <em>pravne ekspertize</em></h2>
+        <p class="sec-head__text">
+          Pružamo pravnu pomoć u svim glavnim oblastima prava — od krivične
+          odbrane do privrednog zastupanja, s posebnim naglaskom na zaštitu
+          ljudskih prava i ustavno-konvencijske postupke.
+        </p>
+      </div>
+
+      <div class="areas__grid">
+        <div class="area reveal">
+          <div class="area__icon"><i class="fas fa-gavel"></i></div>
+          <h3>Krivično pravo</h3>
+          <p>
+            Odbrana okrivljenih u krivičnim postupcima, zastupanje oštećenih,
+            rad na predmetima ratnih zločina, prigovori na optužnice i
+            izrada svih redovnih i vanrednih pravnih lijekova.
+          </p>
+        </div>
+        <div class="area reveal reveal--delay-1">
+          <div class="area__icon"><i class="fas fa-landmark"></i></div>
+          <h3>Ustavno &amp; konvencijsko pravo</h3>
+          <p>
+            Apelacije pred Ustavnim sudom BiH i predstavke pred Europskim sudom
+            za ljudska prava. Zaštita osnovnih prava i sloboda građana
+            protiv neopravdanog djelovanja državnih organa.
+          </p>
+        </div>
+        <div class="area reveal reveal--delay-2">
+          <div class="area__icon"><i class="fas fa-balance-scale"></i></div>
+          <h3>Građansko pravo</h3>
+          <p>
+            Parnični postupci, naknada štete, radni sporovi, brakorazvodne
+            parnice, imovinskopravni odnosi, nasljedstvo, izvršni postupci
+            i zemljišnoknjižni poslovi.
+          </p>
+        </div>
+        <div class="area reveal reveal--delay-3">
+          <div class="area__icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Privredno pravo</h3>
+          <p>
+            Osnivanje i likvidacija privrednih društava, ugovorni odnosi,
+            stečajni postupci, pribavljanje radnih i boravišnih dozvola
+            za strance te statusna pitanja pravnih lica.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services (usluge zastupanja) ===== -->
+  <section class="section section--navy" id="services">
+    <div class="container">
+      <div class="sec-head sec-head--light reveal">
+        <span class="sec-head__eyebrow">Usluge zastupanja</span>
+        <h2 class="sec-head__title">Šta možemo <em>učiniti za vas</em></h2>
+        <p class="sec-head__text">
+          Kompletno pravno zastupanje pred svim domaćim i međunarodnim
+          instancama — od krivične odbrane do osnivanja privrednih društava.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <div class="service reveal">
+          <div class="service__num">01</div>
+          <div class="service__body">
+            <h4>Krivični postupci</h4>
+            <p>Odbrana i zastupanje u krivičnim predmetima pred svim sudovima u BiH, uključujući predmete ratnih zločina pred Sudom BiH.</p>
+          </div>
+        </div>
+        <div class="service reveal reveal--delay-1">
+          <div class="service__num">02</div>
+          <div class="service__body">
+            <h4>Prekršajni i disciplinski postupci</h4>
+            <p>Zastupanje u prekršajnim i disciplinskim postupcima pred nadležnim organima, izrada prigovora i žalbi.</p>
+          </div>
+        </div>
+        <div class="service reveal">
+          <div class="service__num">03</div>
+          <div class="service__body">
+            <h4>Ustavni sud BiH &amp; ESLJP</h4>
+            <p>Sačinjavanje apelacija i predstavki pred Ustavnim sudom BiH i Europskim sudom za zaštitu ljudskih prava i sloboda u Strazburzu.</p>
+          </div>
+        </div>
+        <div class="service reveal reveal--delay-1">
+          <div class="service__num">04</div>
+          <div class="service__body">
+            <h4>Parnični postupci</h4>
+            <p>Kompletno zastupanje u parničnim postupcima uključujući:</p>
+            <ul>
+              <li>Naplata potraživanja</li>
+              <li>Naknada štete</li>
+              <li>Radni sporovi</li>
+              <li>Brakorazvodne parnice i poništaj braka</li>
+              <li>Utvrđivanje očinstva</li>
+              <li>Imovinskopravni odnosi</li>
+              <li>Sudski izvršni postupci</li>
+            </ul>
+          </div>
+        </div>
+        <div class="service reveal">
+          <div class="service__num">05</div>
+          <div class="service__body">
+            <h4>Vanparnični postupci</h4>
+            <p>Zastupanje u svim vrstama vanparničnih postupaka pred nadležnim sudovima i organima uprave.</p>
+          </div>
+        </div>
+        <div class="service reveal reveal--delay-1">
+          <div class="service__num">06</div>
+          <div class="service__body">
+            <h4>Upravni postupci i sporovi</h4>
+            <p>Zastupanje u upravnim postupcima pred organima uprave i u upravnim sporovima pred nadležnim sudovima.</p>
+          </div>
+        </div>
+        <div class="service reveal">
+          <div class="service__num">07</div>
+          <div class="service__body">
+            <h4>Likvidacija i stečaj</h4>
+            <p>Zastupanje u postupcima likvidacije i stečaja privrednih društava, uključujući prijavu tražbina i zastupanje stečajnih dužnika i povjerilaca.</p>
+          </div>
+        </div>
+        <div class="service reveal reveal--delay-1">
+          <div class="service__num">08</div>
+          <div class="service__body">
+            <h4>Zemljišnoknjižni postupci</h4>
+            <p>Zastupanje u zemljišnoknjižnim postupcima, upisi vlasništva, prepisi, službenosti i drugi zemljišnoknjižni poslovi.</p>
+          </div>
+        </div>
+        <div class="service reveal">
+          <div class="service__num">09</div>
+          <div class="service__body">
+            <h4>Osnivanje društava</h4>
+            <p>Osnivanje privrednih društava, udruženja i fondacija — kompletna procedura od izrade akta do registracije kod nadležnih organa.</p>
+          </div>
+        </div>
+        <div class="service reveal reveal--delay-1">
+          <div class="service__num">10</div>
+          <div class="service__body">
+            <h4>Dozvole za strance</h4>
+            <p>Pružamo usluge pribavljanja radnih i boravišnih dozvola za strance, te rješavanje statusnih pitanja u BiH.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Why choose us ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Zašto Mi</span>
+        <h2 class="sec-head__title">Zašto odabrati <em>našu kancelariju</em></h2>
+        <p class="sec-head__text">
+          Razlika između dobrog i izvanrednog advokata je u posvećenosti detaljima,
+          brzini reagovanja i dubini razumijevanja svakog pojedinog predmeta.
+        </p>
+      </div>
+
+      <div class="why__grid">
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-shield-halved"></i></div>
+          <h3>Iskustvo &amp; Pouzdanost</h3>
+          <p>
+            Više od 25 godina rada u pravosuđu i advokaturi, uključujući
+            iskustvo bivšeg sudca — garantija da vaš predmet vodi stručnjak
+            koji poznaje pravosuđe iznutra.
+          </p>
+        </div>
+        <div class="why-card reveal reveal--delay-1">
+          <div class="why-card__icon"><i class="fas fa-handshake-angle"></i></div>
+          <h3>Personalan Pristup</h3>
+          <p>
+            Svaki klijent dobiva direktnu komunikaciju sa advokatom koji vodi
+            predmet. Nema preusmjeravanja, nema čekanja — samo jasne informacije
+            i pažljivo vođenje kroz cijeli proces.
+          </p>
+        </div>
+        <div class="why-card reveal reveal--delay-2">
+          <div class="why-card__icon"><i class="fas fa-clock"></i></div>
+          <h3>Brzo Reagovanje</h3>
+          <p>
+            Pravni problemi ne čekaju. Naše pravilo je odgovor na upit klijenta
+            unutar 24h, a hitni predmeti (pritvor, hapšenje) se preuzimaju
+            istog dana kontaktiranja.
+          </p>
+        </div>
+        <div class="why-card reveal reveal--delay-3">
+          <div class="why-card__icon"><i class="fas fa-lock"></i></div>
+          <h3>Stroga Povjerljivost</h3>
+          <p>
+            Advokatska tajna je apsolutna. Sve informacije koje podijelite sa
+            nama ostaju strogo povjerljive, zaštićene Kodeksom advokatske
+            etike i zakonom.
+          </p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-card__icon"><i class="fas fa-globe"></i></div>
+          <h3>Međunarodna Zastupanja</h3>
+          <p>
+            Predstavke pred Europskim sudom za ljudska prava u Strazburzu,
+            zastupanje stranih državljana, komunikacija na engleskom i
+            njemačkom jeziku.
+          </p>
+        </div>
+        <div class="why-card reveal reveal--delay-1">
+          <div class="why-card__icon"><i class="fas fa-coins"></i></div>
+          <h3>Transparentne Cijene</h3>
+          <p>
+            Jasna tarifa po Uredbi o nagradama i naknadi troškova za rad advokata.
+            Unaprijed dogovoren budžet, bez skrivenih troškova i iznenađenja
+            na kraju postupka.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats / counter ===== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <div class="stat__num"><span data-count="25" data-suffix="+">25+</span></div>
+          <div class="stat__label">Godina iskustva</div>
+        </div>
+        <div class="stat reveal reveal--delay-1">
+          <div class="stat__num"><span data-count="500" data-suffix="+">500+</span></div>
+          <div class="stat__label">Zastupanih predmeta</div>
+        </div>
+        <div class="stat reveal reveal--delay-2">
+          <div class="stat__num"><span data-count="3">3</span></div>
+          <div class="stat__label">Advokata u timu</div>
+        </div>
+        <div class="stat reveal reveal--delay-3">
+          <div class="stat__num"><span data-count="100" data-suffix="%">100%</span></div>
+          <div class="stat__label">Posvećenost klijentu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team ===== -->
+  <section class="section" id="team">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Naš Tim</span>
+        <h2 class="sec-head__title">Upoznajte <em>naše advokate</em></h2>
+        <p class="sec-head__text">
+          Tim iskusnih pravnika sa raznolikim iskustvom u sudstvu i advokaturi,
+          posvećen zaštiti prava i interesa svakog klijenta.
+        </p>
+      </div>
+
+      <div class="team__grid">
+        <!-- Senad Bilić -->
+        <div class="member reveal">
+          <div class="member__photo">
+            <span class="member__badge">Osnivač</span>
+            <img src="assets/img/kancelarija.jpg" alt="Advokat Senad Bilić">
+          </div>
+          <div class="member__info">
+            <h3 class="member__name">Senad Bilić</h3>
+            <span class="member__role">Advokat · Osnivač</span>
+            <div class="member__divider"></div>
+            <p class="member__bio">
+              Rođen 1961. u Sarajevu. Diplomirao na Pravnom fakultetu u Sarajevu
+              1983. Bivši sudac Općinskog suda u Sarajevu (1993–1999), gdje je
+              radio na kaznenim predmetima. Od 1999. godine se bavi
+              advokaturom, donoseći bogato sudsko iskustvo u odbranu stranaka.
+            </p>
+            <div class="member__contact">
+              <a href="tel:+38761144775"><i class="fas fa-phone"></i> 061 144 775</a>
+              <a href="mailto:senad@advokatbilic.ba"><i class="fas fa-envelope"></i> senad@advokatbilic.ba</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Adi Bahtović -->
+        <div class="member reveal reveal--delay-1">
+          <div class="member__photo">
+            <span class="member__badge">Advokat</span>
+            <img src="assets/img/advokat-adi-bahtovic.jpg" alt="Advokat Adi Bahtović">
+          </div>
+          <div class="member__info">
+            <h3 class="member__name">Adi Bahtović</h3>
+            <span class="member__role">Advokat</span>
+            <div class="member__divider"></div>
+            <p class="member__bio">
+              Diplomirani pravnik Pravnog fakulteta u Sarajevu (2008). U kancelariji
+              od 2010. godine — stažirao, zatim pravni asistent, a od 2018.
+              advokat. Specijaliziran za krivično pravo s brojnim treinzima
+              (DNK dokazi, ratni zločini, naknada štete). Engleski C1.
+            </p>
+            <div class="member__contact">
+              <a href="tel:+38761160855"><i class="fas fa-phone"></i> 061 160 855</a>
+              <a href="mailto:adi.bahtovic@gmail.com"><i class="fas fa-envelope"></i> adi.bahtovic@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zlatan Bilić -->
+        <div class="member reveal reveal--delay-2">
+          <div class="member__photo">
+            <span class="member__badge">Stručni saradnik</span>
+            <img src="assets/img/advokat-zlatan-bilic.jpg" alt="Zlatan Bilić">
+          </div>
+          <div class="member__info">
+            <h3 class="member__name">Zlatan Bilić</h3>
+            <span class="member__role">Advokatski stručni saradnik</span>
+            <div class="member__divider"></div>
+            <p class="member__bio">
+              Magistar prava (2019) s položenim pravosudnim ispitom. Četiri
+              godine radnog iskustva u advokaturi — radi na krivičnim, građanskim
+              i upravnim predmetima svih vrsta i stepena kompleksnosti.
+              Samostalno vodi građanske i upravne postupke. Engleski C1, njemački A2.
+            </p>
+            <div class="member__contact">
+              <a href="tel:+38762453373"><i class="fas fa-phone"></i> 062 453 373</a>
+              <a href="mailto:zlatan.bilic992@gmail.com"><i class="fas fa-envelope"></i> zlatan.bilic992@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Kako Radimo</span>
+        <h2 class="sec-head__title">Naš <em>proces rada</em></h2>
+        <p class="sec-head__text">
+          Jasan, transparentan četverostepeni pristup koji osigurava da svaki
+          klijent dobije pažnju i stručnost koju njegov predmet zahtijeva.
+        </p>
+      </div>
+
+      <div class="process__grid">
+        <div class="step reveal">
+          <div class="step__num">I</div>
+          <h4>Inicijalni razgovor</h4>
+          <p>Prva konsultacija u kojoj slušamo vašu situaciju i procjenjujemo pravne mogućnosti.</p>
+        </div>
+        <div class="step reveal reveal--delay-1">
+          <div class="step__num">II</div>
+          <h4>Analiza predmeta</h4>
+          <p>Prikupljanje dokaza, pravna analiza, procjena rizika i izrada strategije zastupanja.</p>
+        </div>
+        <div class="step reveal reveal--delay-2">
+          <div class="step__num">III</div>
+          <h4>Zastupanje</h4>
+          <p>Aktivno zastupanje pred nadležnim organima, izrada podnesaka i zastupanje na ročištima.</p>
+        </div>
+        <div class="step reveal reveal--delay-3">
+          <div class="step__num">IV</div>
+          <h4>Rezultat</h4>
+          <p>Postizanje najboljeg mogućeg ishoda i praćenje izvršenja odluke.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Ethics / Kodeks ===== -->
+  <section class="section" id="ethics">
+    <div class="container ethics__grid">
+      <div class="ethics__media reveal">
+        <img src="assets/img/kodeks.jpg" alt="Kodeks advokatske etike">
+      </div>
+      <div class="ethics__content reveal reveal--delay-1">
+        <div class="sec-head" style="text-align:left;">
+          <span class="sec-head__eyebrow">Kodeks Etike</span>
+          <h2 class="sec-head__title">Načela <em>advokatske profesije</em></h2>
+        </div>
+        <p class="about__lead">
+          U društvu zasnovanom na vladavini zakona advokati imaju posebnu ulogu.
+          Advokati moraju služiti interesima pravde kao i onima čija su im prava
+          i slobode povjereni da ih štite i brane. Naša dužnost nije samo da
+          zastupamo svoju stranku, već da joj budemo i savjetnici u najboljem smjeru.
+        </p>
+
+        <div class="ethics__list">
+          <div class="ethics__item">
+            <span class="ethics__num">1</span>
+            <div>
+              <h4>Osnovni moralni princip</h4>
+              <p>Dosljedna borba za vladavinu prava i zaštitu sloboda građana, u granicama Zakona i moralnih načela društva.</p>
+            </div>
+          </div>
+          <div class="ethics__item">
+            <span class="ethics__num">2</span>
+            <div>
+              <h4>Nezavisnost advokata</h4>
+              <p>Advokat čuva svoju nezavisnost i štiti interese stranke samo sredstvima koja su u skladu sa zakonom i dostojanstvom poziva.</p>
+            </div>
+          </div>
+          <div class="ethics__item">
+            <span class="ethics__num">3</span>
+            <div>
+              <h4>Advokatska tajna</h4>
+              <p>Sve što advokat sazna u vezi sa zastupanjem stranke strogo je zaštićeno advokatskom tajnom i ne može se otkriti.</p>
+            </div>
+          </div>
+          <div class="ethics__item">
+            <span class="ethics__num">4</span>
+            <div>
+              <h4>Korektnost prema stranci</h4>
+              <p>Advokat je dužan savjesno ispunjavati sve dužnosti, čuvati ugled advokature i pružati pomoć socijalno ugroženim osobama.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="section section--navy">
+    <div class="container">
+      <div class="sec-head sec-head--light reveal">
+        <span class="sec-head__eyebrow">Reference</span>
+        <h2 class="sec-head__title">Šta kažu <em>naši klijenti</em></h2>
+        <p class="sec-head__text">
+          Povjerenje koje nam klijenti ukazuju je najveća nagrada za naš rad.
+          Ovo su neka od iskustava koje su podijelili.
+        </p>
+      </div>
+
+      <div class="testi__grid">
+        <div class="testi reveal">
+          <div class="testi__quote-icon"><i class="fas fa-quote-left"></i></div>
+          <div class="testi__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testi__text">
+            "Gospodin Bilić je zastupao mog sina u krivičnom postupku i
+            zahvaljujući njegovoj stručnoj odbrani dobio je uslovnu osudu.
+            Profesionalan, dostupan i izuzetno temeljit u pripremi odbrane.
+            Toplo preporučujem."
+          </p>
+          <div class="testi__author">
+            <div class="testi__avatar">M.H.</div>
+            <div>
+              <h4>Mirsad H.</h4>
+              <span>Sarajevo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi reveal reveal--delay-1">
+          <div class="testi__quote-icon"><i class="fas fa-quote-left"></i></div>
+          <div class="testi__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testi__text">
+            "Nakon godina čekanja na rješenje imovinskopravnog spora, tim
+            kancelarije Bilić je preuzeo predmet i postigao povoljno rješenje
+            u rekordnom roku. Posebno cijenim njihovu transparentnost u
+            komunikaciji tokom cijelog postupka."
+          </p>
+          <div class="testi__author">
+            <div class="testi__avatar">A.K.</div>
+            <div>
+              <h4>Amra K.</h4>
+              <span>Sarajevo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi reveal reveal--delay-2">
+          <div class="testi__quote-icon"><i class="fas fa-quote-left"></i></div>
+          <div class="testi__stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testi__text">
+            "Po mojoj firmi su pomogli u postupku likvidacije i osnivanju
+            novog društva. Brzo, profesionalno i uz jasno objašnjene korake.
+            Komunikacija na engleskom jeziku mi je bila bitna kao strastvenom
+            investitoru iz inozemstva. Hvala!"
+          </p>
+          <div class="testi__author">
+            <div class="testi__avatar">J.R.</div>
+            <div>
+              <h4>James R.</h4>
+              <span>Investitor, UK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container faq__wrap">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Česta Pitanja</span>
+        <h2 class="sec-head__title">Šta klijenti <em>najčešće pitaju</em></h2>
+        <p class="sec-head__text">
+          Pravni postupci mogu biti zbunjujući. Evo odgovora na pitanja koja
+          nam klijenti postavljaju najčešće.
+        </p>
+      </div>
+
+      <div class="faq__list">
+        <details class="faq__item reveal">
+          <summary>
+            <span>Koliko traje prva konsultacija i da li je besplatna?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Prva konsultacija traje 30–45 minuta i potpuno je besplatna.
+              Tokom konsultacije ćemo analizirati vašu situaciju, procijeniti
+              pravne mogućnosti i dati vam jasnu procjenu o budućim koracima
+              i očekivanim troškovima zastupanja.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>
+            <span>Kako se određuje cijena advokatskih usluga?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Cijena se određuje po Tarifi o nagradama i naknadi troškova za
+              rad advokata, koja propisuje bodove za svaku vrstu pravne radnje.
+              Vrijednost boda se utvrđuje periodično. Za kompletno zastupanje
+              možemo ugovoriti fiksni iznos ili rad po satu, ovisno o vrsti predmeta.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>
+            <span>Da li zastupate klijente izvan Sarajeva?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Da, zastupamo klijente iz cijele Bosne i Hercegovine pred svim
+              sudovima u FBiH, RS i Brčko Distriktu. Također zastupamo i
+              klijente iz inozemstva — bivše državljane BiH, strane državljane
+              i pravna lica sa sjedištem van BiH.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>
+            <span>Šta ako nemam mogućnost doći u kancelariju?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Sastanke je moguće zakazati i online — putem video poziva
+              (Zoom, Teams, Viber). Za klijente koji zbog zdravstvenih ili
+              drugih opravdanih razloga ne mogu doći u kancelariju, moguć je
+              i sastanak na drugoj lokaciji uz dogovor. Hitni predmeti
+              (pritvor, hapšenje) se rješavaju 24/7.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>
+            <span>Koliko traje krivični postupak?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Trajanje zavisi od složenosti predmeta, suda pred kojim se vodi
+              i broja svjedoka/dokaza. Jednostavni predmeti se mogu okončati
+              za 3–6 mjeseci, dok složeni predmeti (npr. ratni zločini,
+              privredni kriminal) mogu trajati godinama. Tokom prvog razgovora
+              ćemo vam dati realnu procjenu za vaš konkretni predmet.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq__item reveal">
+          <summary>
+            <span>Da li možete podnijeti predstavku pred ESLJP u Strazburzu?</span>
+            <i class="fas fa-plus"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>
+              Da. Advokat Adi Bahtović ima specijalizaciju i kontinuirano
+              usavršavanje iz oblasti Evropske konvencije za zaštitu ljudskih
+              prava. Podnosimo predstavke pred Europskim sudom za ljudska prava
+              u Strazburzu kada su ispunjeni formalni uslovi — iscrpljenje
+              domaćih pravnih lijekova i povreda Konvencije.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section section--cream" id="contact">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__eyebrow">Kontakt</span>
+        <h2 class="sec-head__title">Razgovarajmo o <em>vašem predmetu</em></h2>
+        <p class="sec-head__text">
+          Sastanke je potrebno prethodno zakazati na ponuđene telefone.
+          Prva konsultacija je besplatna.
+        </p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <div class="contact__info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Adresa</h4>
+              <p>Kemal Begova br. 4<br>71000 Sarajevo<br>Bosna i Hercegovina</p>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Telefon</h4>
+              <a href="tel:+38733556790">+387 33 556 790</a>
+              <a href="tel:+38733556791">Fax: +387 33 556 791</a>
+              <a href="tel:+38761144775">Mobitel: 061 144 775</a>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>E-mail</h4>
+              <a href="mailto:senad@advokatbilic.ba">senad@advokatbilic.ba</a>
+              <a href="mailto:adv.bilic@gmail.com">adv.bilic@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact__hours">
+            <h4><i class="far fa-clock"></i> Radno vrijeme</h4>
+            <div class="contact__hours-row"><span>Ponedjeljak</span><span>08:00 – 16:00</span></div>
+            <div class="contact__hours-row"><span>Utorak</span><span>08:00 – 16:00</span></div>
+            <div class="contact__hours-row"><span>Srijeda</span><span>08:00 – 16:00</span></div>
+            <div class="contact__hours-row"><span>Četvrtak</span><span>08:00 – 16:00</span></div>
+            <div class="contact__hours-row"><span>Petak</span><span>08:00 – 16:00</span></div>
+            <div class="contact__hours-row is-closed"><span>Subota</span><span>Neradna</span></div>
+            <div class="contact__hours-row is-closed"><span>Nedjelja</span><span>Neradna</span></div>
+          </div>
+        </div>
+
+        <div class="contact__form reveal reveal--delay-1">
+          <h3>Pošaljite poruku odmah</h3>
+          <p class="contact__form-sub">Popunite formu i mi ćemo Vas kontaktirati u najkraćem roku.</p>
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Ime i prezime <span>*</span></label>
+                <input type="text" name="name" class="form-control" required>
+              </div>
+              <div class="form-group">
+                <label>Email <span>*</span></label>
+                <input type="email" name="email" class="form-control" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Broj telefona</label>
+              <input type="tel" name="phone" class="form-control">
+            </div>
+            <div class="form-group">
+              <label>Predmet</label>
+              <select name="subject" class="form-control">
+                <option value="">Izaberite oblast prava...</option>
+                <option>Krivično pravo</option>
+                <option>Ustavno i konvencijsko pravo</option>
+                <option>Građansko pravo</option>
+                <option>Privredno pravo</option>
+                <option>Drugo</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Poruka <span>*</span></label>
+              <textarea name="message" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold" style="width:100%; justify-content:center;">
+              Pošalji poruku <i class="fas fa-paper-plane"></i>
+            </button>
+            <p class="form-note" style="margin-top:14px; font-size:.88rem; text-align:center;"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Map strip ===== -->
+  <div class="map-strip">
+    <div class="container map-strip__inner">
+      <span><i class="fas fa-map-marker-alt"></i> <strong>Adresa:</strong> Kemal Begova br. 4, 71000 Sarajevo</span>
+      <span><i class="fas fa-phone"></i> <strong>Telefon:</strong> +387 33 556 790</span>
+      <span><i class="far fa-clock"></i> <strong>Radno vrijeme:</strong> Pon – Pet 08:00 – 16:00</span>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#home" class="brand">
+            <span class="brand__logo"><img src="assets/img/logo.png" alt="Bilić Law Logo"></span>
+            <span class="brand__text">
+              <span class="brand__name">Bilić</span>
+              <span class="brand__sub">Advokat Sarajevo</span>
+            </span>
+          </a>
+          <p>
+            Advokatska kancelarija Bilić pruža profesionalnu pravnu pomoć u
+            krivičnom, građanskom, privrednom i ustavno-konvencijskom pravu.
+            Više od dvije decenije iskustva u zastupanju klijenata pred svim
+            domaćim sudovima i međunarodnim instancama.
+          </p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Brze veze</h4>
+          <ul>
+            <li><a href="#home">Početna</a></li>
+            <li><a href="#about">O nama</a></li>
+            <li><a href="#services">Usluge</a></li>
+            <li><a href="#team">Advokati</a></li>
+            <li><a href="#ethics">Etika</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Usluge</h4>
+          <ul>
+            <li><a href="#services">Krivično pravo</a></li>
+            <li><a href="#services">Građansko pravo</a></li>
+            <li><a href="#services">Privredno pravo</a></li>
+            <li><a href="#services">Ustavno pravo</a></li>
+            <li><a href="#services">Parnični postupci</a></li>
+            <li><a href="#services">Stečaj i likvidacija</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Kontakt</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kemal Begova br. 4<br>71000 Sarajevo<br>Bosna i Hercegovina</span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone"></i>
+            <span>
+              <a href="tel:+38733556790">+387 33 556 790</a><br>
+              <a href="tel:+38761144775">061 144 775</a>
+            </span>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>
+              <a href="mailto:senad@advokatbilic.ba">senad@advokatbilic.ba</a><br>
+              <a href="mailto:adv.bilic@gmail.com">adv.bilic@gmail.com</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        © <span id="year"></span> Advokatska Kancelarija Bilić. Sva prava zadržana. ·
+        Demo verzija — izrađeno po uzoru na Judges HTML template.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" aria-label="Na vrh"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Mobile floating CTA bar -->
+  <div class="mobile-cta" aria-label="Brze akcije">
+    <a href="tel:+38761144775" class="mobile-cta__btn mobile-cta__btn--call">
+      <i class="fas fa-phone"></i>
+      <span>Pozovi</span>
+    </a>
+    <a href="#contact" class="mobile-cta__btn mobile-cta__btn--msg">
+      <i class="fas fa-comment-dots"></i>
+      <span>Pošalji poruku</span>
+    </a>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
